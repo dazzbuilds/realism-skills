@@ -8,6 +8,11 @@
   ],
   "scripts": {
     "test": "npm test --workspaces",
-    "check": "node tools/check.mjs"
+    "check": "node tools/build-demo.mjs --check && node tools/check.mjs",
+    "demo": "node tools/build-demo.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
   }
 }

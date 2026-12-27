@@ -4,7 +4,7 @@
 the wind blows, who is hungry. What happens next is up to them. A small JavaScript engine without
 dependencies, a simulator, and a skill for your coding agent.
 
-![A morning from above, every animal with its reason](https://raw.githubusercontent.com/dazzbuilds/realism-skills/main/media/living-animals.png)
+![A wolf chases a rabbit through a meadow at sunrise, each with its reason above its head](https://raw.githubusercontent.com/dazzbuilds/realism-skills/main/media/living-animals.jpg)
 
 ## What it brings
 
@@ -20,9 +20,12 @@ dependencies, a simulator, and a skill for your coding agent.
 ## Try it
 
 ```
-npx living-animals demo        # one HTML page: a morning from above. Your mouse is the visitor.
+npx living-animals demo        # one HTML page: a 3D meadow. Walk in, or just watch.
 npx living-animals mornings    # simulate 20 mornings and see whether it is alive or a script
 ```
+
+The demo is a single file that works offline. Small animals are drawn larger than life there, so you
+can see them. Everything they do comes from the engine, nothing is scripted.
 
 ## In your game
 

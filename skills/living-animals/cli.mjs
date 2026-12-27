@@ -24,9 +24,9 @@ async function approach() {
 function demo() {
   const out = resolve(args.find((a, i) => !a.startsWith('-') && args[i - 1] !== '--species') || 'living-animals.html');
   if (existsSync(out) && !flag('--force')) fail(`${out} exists (use --force to replace it)`);
-  const extra = species(); const engine = readFileSync(join(ROOT, 'lib', 'living.js'), 'utf8').replace(/^export /gm, '');
-  writeFileSync(out, readFileSync(join(ROOT, 'lib', 'demo.html'), 'utf8').replace('/*ENGINE*/', () => engine).replace('/*EXTRA*/{}', () => JSON.stringify(extra).replaceAll('<', '\\u003c')));
-  console.log(`${out}\nOpen it in a browser. Move the mouse to walk through as the visitor.`);
+  const extra = species();
+  writeFileSync(out, readFileSync(join(ROOT, 'lib', 'demo.html'), 'utf8').replace('/*EXTRA*/{}', () => JSON.stringify(extra).replaceAll('<', '\\u003c')));
+  console.log(`${out}\nOpen it in a browser. Walk in with W A S D, or just watch. Click an animal to see what it knows.`);
 }
 async function mornings() {
   const n = Number(opt('--count') || 20), minutes = Number(opt('--minutes') || 20);
@@ -48,7 +48,7 @@ function skill() {
 }
 const help = () => console.log(`living-animals ${version}: animals that decide for themselves
 
-  npx living-animals demo [file.html]                  one morning from above, with every animal's reason
+  npx living-animals demo [file.html]                  a 3D meadow: walk in, or watch and read what they think
   npx living-animals approach deer                     how close can a person get, slowly, walking, running
   npx living-animals mornings [--count 20] [--world f] simulate many, see whether it is alive or a script
   npx living-animals skill [--project | --dir <dir>]   install the skill for your agent

@@ -38,8 +38,8 @@ for (const a of world.animals) { mesh.position.set(a.x, ground(a.x, a.z) + a.up,
 
 Without npm: copy `lib/living.js` next to your page and import `./living.js`.
 
-`npx living-animals demo` writes one HTML page: a map from above with every animal's reason beside
-it. Move the mouse to walk through as the visitor.
+`npx living-animals demo` writes one HTML page: a 3D meadow at eye level. Walk in with W A S D, or just watch;
+the camera goes where something happens. Every animal shows its reason, and a click opens what it knows.
 
 ## The workflow
 
@@ -47,10 +47,10 @@ it. Move the mouse to walk through as the visitor.
    flight distance, group size, what it fears. Put `KNOWN`, `RELATIVE` or `GUESS` and a source next
    to every value. The built-in species are starting points and count as RELATIVE.
    → `references/species.md`
-2. **Watch it from above first**, as dots with reasons: `npx living-animals demo --species goat.json`
-   shows your own species. Then walk up to it: `npx living-animals approach goat --species goat.json`
+2. **Watch it in the demo first**, with simple bodies and every reason visible:
+   `npx living-animals demo --species goat.json` shows your own species. Then walk up to it: `npx living-animals approach goat --species goat.json`
    says at how many metres it watches, leaves and flees when you creep, walk or run. Compare that
-   with step 1. Do not start with models and animation.
+   with step 1. Do not start with your own models and animation.
 3. **Simulate many mornings:** `npx living-animals mornings --world my-world.mjs`, a file with
    `export default (seed) => { const w = createWorld({ seed }); …; return w }`. Read the table before you tune.
    → `references/tuning.md`

@@ -3,6 +3,7 @@ import { execFileSync } from 'node:child_process'; import { existsSync, mkdtempS
 const root = new URL('..', import.meta.url).pathname, dir = mkdtempSync(join(tmpdir(), 'skills-')), sh = (c, a, cwd) => execFileSync(c, a, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); let bad = 0; const ok = (t, what) => { console.log(`${t ? 'ok  ' : 'BAD '} ${what}`); if (!t) bad++; };
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
 try {
+  { let same = true; try { sh('node', [join(root, 'tools', 'build-demo.mjs'), '--check'], root); } catch { same = false; } ok(same, 'living-animals: lib/demo.html is built from demo/'); }
   for (const name of readdirSync(join(root, 'skills'))) {
     const at = join(root, 'skills', name), p = JSON.parse(readFileSync(join(at, 'package.json'))), md = readFileSync(join(at, 'SKILL.md'), 'utf8');
     ok(p.name === name && md.includes(`\nname: ${name}\n`), `${name}: folder, package and skill have one name`);
