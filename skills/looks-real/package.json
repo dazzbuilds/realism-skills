@@ -1,0 +1,57 @@
+{
+  "name": "looks-real",
+  "version": "0.1.0",
+  "description": "Find out why a 3D scene looks fake: put the real photo next to the render, measure colour, contrast and detail, and prove every lighting trick with an on/off picture. An agent skill and a command line tool.",
+  "keywords": [
+    "3d",
+    "realism",
+    "rendering",
+    "three.js",
+    "blender",
+    "webgl",
+    "lighting",
+    "image-comparison",
+    "agent-skill",
+    "claude-code",
+    "skill"
+  ],
+  "homepage": "https://github.com/dazzbuilds/wild-skills/tree/main/skills/looks-real#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dazzbuilds/wild-skills.git",
+    "directory": "skills/looks-real"
+  },
+  "bugs": {
+    "url": "https://github.com/dazzbuilds/wild-skills/issues"
+  },
+  "license": "MIT",
+  "author": "Kunal Siyag",
+  "type": "module",
+  "bin": {
+    "looks-real": "cli.mjs"
+  },
+  "exports": {
+    ".": "./lib/tricks.js",
+    "./tricks": "./lib/tricks.js",
+    "./soft-light": "./lib/soft-light.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/",
+    "references/",
+    "SKILL.md",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

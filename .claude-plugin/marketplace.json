@@ -1,0 +1,17 @@
+{
+  "name": "wild-skills",
+  "owner": {
+    "name": "Kunal Siyag"
+  },
+  "metadata": {
+    "description": "Skills from a dinosaur forest and an eagle over Shibuya."
+  },
+  "plugins": [
+    {
+      "name": "wild-skills",
+      "source": "./",
+      "description": "looks-real, living-animals and build-thread.",
+      "version": "0.1.0"
+    }
+  ]
+}

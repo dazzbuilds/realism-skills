@@ -1,0 +1,18 @@
+{
+  "name": "wild-skills",
+  "version": "0.1.0",
+  "description": "Three skills from two finished worlds: looks-real (why does my 3D scene look fake?), living-animals (instincts instead of scripts) and build-thread (a project becomes a thread).",
+  "author": {
+    "name": "Kunal Siyag"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/dazzbuilds/wild-skills",
+  "keywords": [
+    "3d",
+    "realism",
+    "three.js",
+    "game-ai",
+    "animals",
+    "build-in-public"
+  ]
+}

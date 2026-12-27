@@ -1,0 +1,55 @@
+{
+  "name": "build-thread",
+  "version": "0.1.0",
+  "description": "Turn a finished project into an X thread or picture carousel: true numbers from your Claude Code history, before/after pictures and clips, and a check for lengths, media and unproven claims. An agent skill and a command line tool. Never posts by itself.",
+  "keywords": [
+    "x",
+    "twitter",
+    "thread",
+    "build-in-public",
+    "before-after",
+    "carousel",
+    "launch",
+    "agent-skill",
+    "claude-code",
+    "skill"
+  ],
+  "homepage": "https://github.com/dazzbuilds/wild-skills/tree/main/skills/build-thread#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dazzbuilds/wild-skills.git",
+    "directory": "skills/build-thread"
+  },
+  "bugs": {
+    "url": "https://github.com/dazzbuilds/wild-skills/issues"
+  },
+  "license": "MIT",
+  "author": "Kunal Siyag",
+  "type": "module",
+  "bin": {
+    "build-thread": "cli.mjs"
+  },
+  "exports": {
+    "./card": "./lib/card.mjs",
+    "./check": "./lib/check.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/",
+    "references/",
+    "SKILL.md",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "wild-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "skills/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces",
+    "check": "node tools/check.mjs"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "living-animals",
+  "version": "0.1.0",
+  "description": "Animals that decide for themselves: needs, limited senses, fear in steps and a body with limits instead of scripts. A small JavaScript engine without dependencies, a simulator that shows whether the world is alive, and an agent skill.",
+  "keywords": [
+    "game-ai",
+    "animals",
+    "behaviour",
+    "simulation",
+    "predator-prey",
+    "three.js",
+    "gamedev",
+    "npc",
+    "agent-skill",
+    "claude-code",
+    "skill"
+  ],
+  "homepage": "https://github.com/dazzbuilds/wild-skills/tree/main/skills/living-animals#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dazzbuilds/wild-skills.git",
+    "directory": "skills/living-animals"
+  },
+  "bugs": {
+    "url": "https://github.com/dazzbuilds/wild-skills/issues"
+  },
+  "license": "MIT",
+  "author": "Kunal Siyag",
+  "type": "module",
+  "bin": {
+    "living-animals": "cli.mjs"
+  },
+  "exports": {
+    ".": "./lib/living.js",
+    "./mornings": "./lib/mornings.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/",
+    "references/",
+    "SKILL.md",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
