@@ -4,7 +4,7 @@
 different, fix the biggest thing first, and prove every lighting trick with an on/off picture. A
 command line tool, two three.js helpers and a skill for your coding agent.
 
-![Rounds 1, 2, 4 and 12 of one picture: the grey check shows the apple in the shadow of the mug](https://raw.githubusercontent.com/dazzbuilds/wild-skills/main/media/looks-real.jpg)
+![Rounds 1, 2, 4 and 12 of one picture: the grey check shows the apple in the shadow of the mug](https://raw.githubusercontent.com/dazzbuilds/realism-skills/main/media/looks-real.jpg)
 
 Rounds 1, 2, 4 and 12 of one picture, made only from code by an agent with this skill. The grey round
 showed the apple standing in the shadow of the mug. `measure` then said: too warm, too bright, colour

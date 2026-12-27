@@ -14,14 +14,14 @@
     "claude-code",
     "skill"
   ],
-  "homepage": "https://github.com/dazzbuilds/wild-skills/tree/main/skills/build-thread#readme",
+  "homepage": "https://github.com/dazzbuilds/realism-skills/tree/main/skills/build-thread#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dazzbuilds/wild-skills.git",
+    "url": "git+https://github.com/dazzbuilds/realism-skills.git",
     "directory": "skills/build-thread"
   },
   "bugs": {
-    "url": "https://github.com/dazzbuilds/wild-skills/issues"
+    "url": "https://github.com/dazzbuilds/realism-skills/issues"
   },
   "license": "MIT",
   "author": "Kunal Siyag",

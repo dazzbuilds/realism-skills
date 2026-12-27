@@ -4,7 +4,7 @@
 the wind blows, who is hungry. What happens next is up to them. A small JavaScript engine without
 dependencies, a simulator, and a skill for your coding agent.
 
-![A morning from above, every animal with its reason](https://raw.githubusercontent.com/dazzbuilds/wild-skills/main/media/living-animals.png)
+![A morning from above, every animal with its reason](https://raw.githubusercontent.com/dazzbuilds/realism-skills/main/media/living-animals.png)
 
 ## What it brings
 

@@ -1,16 +1,16 @@
 {
-  "name": "wild-skills",
+  "name": "realism-skills",
   "owner": {
     "name": "Kunal Siyag"
   },
   "metadata": {
-    "description": "Skills from a dinosaur forest and an eagle over Shibuya."
+    "description": "Skills that make made-up worlds feel real."
   },
   "plugins": [
     {
-      "name": "wild-skills",
+      "name": "realism-skills",
       "source": "./",
-      "description": "looks-real, living-animals and build-thread.",
+      "description": "Skills that make made-up worlds feel real: looks-real (why does my 3D scene look fake?), living-animals (instincts instead of scripts) and build-thread (a project becomes a thread).",
       "version": "0.1.0"
     }
   ]

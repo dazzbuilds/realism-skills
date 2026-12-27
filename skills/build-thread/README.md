@@ -4,7 +4,7 @@
 carousel: the true numbers, the turns in the story, before/after pictures and clips, and a last check
 before you post. A command line tool and a skill for your coding agent. It never posts by itself.
 
-![A before/after card](https://raw.githubusercontent.com/dazzbuilds/wild-skills/main/media/build-thread.jpg)
+![A before/after card](https://raw.githubusercontent.com/dazzbuilds/realism-skills/main/media/build-thread.jpg)
 
 ## What it brings
 

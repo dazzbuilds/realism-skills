@@ -1,6 +1,6 @@
 // Checks every package the way a stranger gets it: packed, installed in an empty folder, started.
 import { execFileSync } from 'node:child_process'; import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-const root = new URL('..', import.meta.url).pathname, dir = mkdtempSync(join(tmpdir(), 'wild-')), sh = (c, a, cwd) => execFileSync(c, a, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); let bad = 0; const ok = (t, what) => { console.log(`${t ? 'ok  ' : 'BAD '} ${what}`); if (!t) bad++; };
+const root = new URL('..', import.meta.url).pathname, dir = mkdtempSync(join(tmpdir(), 'skills-')), sh = (c, a, cwd) => execFileSync(c, a, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); let bad = 0; const ok = (t, what) => { console.log(`${t ? 'ok  ' : 'BAD '} ${what}`); if (!t) bad++; };
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
 try {
   for (const name of readdirSync(join(root, 'skills'))) {
