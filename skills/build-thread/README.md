@@ -19,11 +19,11 @@ before you post. A command line tool and a skill for your coding agent. It never
 ## Try it
 
 ```
-npx build-thread numbers --project . --since 2026-12-01    # agents, tokens, tool calls, searches, days
-npx build-thread card before.jpg after.jpg -o 01.jpg --title "Ask why it looks fake" --text "Trees too straight, too even."
-npx build-thread cards cards.json                          # up to 20 upright pictures in one style
-npx build-thread wipe before.mp4 after.mp4 -o wipe.mp4     # one clip with a moving line (needs ffmpeg)
-npx build-thread check THREAD.txt
+npx @dazzbuilds/build-thread numbers --project . --since 2026-12-01    # agents, tokens, tool calls, searches, days
+npx @dazzbuilds/build-thread card before.jpg after.jpg -o 01.jpg --title "Ask why it looks fake" --text "Trees too straight, too even."
+npx @dazzbuilds/build-thread cards cards.json                          # up to 20 upright pictures in one style
+npx @dazzbuilds/build-thread wipe before.mp4 after.mp4 -o wipe.mp4     # one clip with a moving line (needs ffmpeg)
+npx @dazzbuilds/build-thread check THREAD.txt
 ```
 
 `cards.json`: `[{ "top": "a.jpg", "bottom": "b.jpg", "title": "…", "text": "…", "labels": ["Real", "Ours"] }]`
@@ -34,8 +34,8 @@ prints no messages and sends nothing.
 ## For your agent
 
 ```
-npx build-thread skill             # into ~/.claude/skills
-npx build-thread skill --project   # into ./.claude/skills
+npx @dazzbuilds/build-thread skill             # into ~/.claude/skills
+npx @dazzbuilds/build-thread skill --project   # into ./.claude/skills
 ```
 
 Then ask: *"write a thread about this project"*.

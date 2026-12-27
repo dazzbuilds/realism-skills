@@ -1,5 +1,5 @@
 {
-  "name": "build-thread",
+  "name": "@dazzbuilds/build-thread",
   "version": "0.1.0",
   "description": "Turn a finished project into an X thread or picture carousel: true numbers from your Claude Code history, before/after pictures and clips, and a check for lengths, media and unproven claims. An agent skill and a command line tool. Never posts by itself.",
   "keywords": [

@@ -11,7 +11,7 @@ sounds like an advert. The thread shows the work. It does not praise it.
 ## The workflow
 
 1. **Collect what is true.** Read the project's notes and run
-   `npx build-thread numbers --project <folder>`. It counts agents, tokens, tool calls, searches
+   `npx @dazzbuilds/build-thread numbers --project <folder>`. It counts agents, tokens, tool calls, searches
    and days from the Claude Code history on this computer. Nothing is sent anywhere.
    It counts every session started in that folder. If other work happened there too, narrow it with
    `--since` and `--until`, or say what is included.
@@ -26,14 +26,14 @@ sounds like an advert. The thread shows the work. It does not praise it.
    - *Explanations* (how it was made): a picture carousel, real or before on top, yours below, one
      trick per picture. People look at explaining pictures and skip explaining videos.
 4. **Make the media.**
-   `npx build-thread card before.jpg after.jpg -o 01.jpg --title "…" --text "…" --labels "Before|After"`
-   `npx build-thread cards cards.json` for a whole carousel, the file being a list:
+   `npx @dazzbuilds/build-thread card before.jpg after.jpg -o 01.jpg --title "…" --text "…" --labels "Before|After"`
+   `npx @dazzbuilds/build-thread cards cards.json` for a whole carousel, the file being a list:
    `[{ "top": "a.jpg", "bottom": "b.jpg", "title": "…", "text": "…", "labels": ["Real", "Ours"] }]`
-   `npx build-thread wipe before.mp4 after.mp4 -o wipe.mp4` for a clip with a moving line (`--no-labels` for the first post)
+   `npx @dazzbuilds/build-thread wipe before.mp4 after.mp4 -o wipe.mp4` for a clip with a moving line (`--no-labels` for the first post)
 5. **Write `THREAD.txt`**. Every post starts with a line `=== 1 · what is attached: file.mp4 ===`,
    without a file just `=== 2 ===`. File paths count from the folder of `THREAD.txt`.
    → `references/voice.md`
-6. **Check:** `npx build-thread check THREAD.txt`. Fix everything it reports.
+6. **Check:** `npx @dazzbuilds/build-thread check THREAD.txt`. Fix everything it reports.
 7. **Show the person the files and the text. They post it.** Never post, and never call edited
    material live or real time.
 

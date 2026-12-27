@@ -37,12 +37,12 @@ async function check() {
 function skill() { const base = opt('--dir') ? resolve(opt('--dir')) : flag('--project') ? resolve('.claude', 'skills') : join(homedir(), '.claude', 'skills'), dest = join(base, NAME); if (existsSync(dest) && readdirSync(dest).length && !flag('--force')) fail(`${dest} exists (use --force to replace it)`); for (const f of ['SKILL.md', 'references', 'lib', 'LICENSE']) cpSync(join(ROOT, f), join(dest, f), { recursive: true, force: true }); console.log(`Installed the ${NAME} skill (v${version}) in ${dest}`); }
 const help = () => console.log(`build-thread ${version}: turn a finished project into a thread
 
-  npx build-thread numbers [--project dir] [--since 2026-12-01] [--everywhere]   what it took, counted on this computer
-  npx build-thread card <top> <bottom> [-o 01.jpg] [--title …] [--text …]        one upright comparison picture
-  npx build-thread cards <cards.json> [--dir out]                                a whole carousel
-  npx build-thread wipe <before.mp4> <after.mp4> [-o wipe.mp4]                   before and after in one clip (needs ffmpeg)
-  npx build-thread check <THREAD.txt>                                            lengths, media, unproven numbers
-  npx build-thread skill [--project | --dir <dir>]                               install the skill for your agent
+  npx @dazzbuilds/build-thread numbers [--project dir] [--since 2026-12-01] [--everywhere]   what it took, counted on this computer
+  npx @dazzbuilds/build-thread card <top> <bottom> [-o 01.jpg] [--title …] [--text …]        one upright comparison picture
+  npx @dazzbuilds/build-thread cards <cards.json> [--dir out]                                a whole carousel
+  npx @dazzbuilds/build-thread wipe <before.mp4> <after.mp4> [-o wipe.mp4]                   before and after in one clip (needs ffmpeg)
+  npx @dazzbuilds/build-thread check <THREAD.txt>                                            lengths, media, unproven numbers
+  npx @dazzbuilds/build-thread skill [--project | --dir <dir>]                               install the skill for your agent
 
 It never posts anything.`);
 await ({ numbers, card, cards, wipe, check, skill, path: () => console.log(ROOT), '-v': () => console.log(version), '--version': () => console.log(version) }[cmd] || help)();
